@@ -1,7 +1,9 @@
 // server.js
 import express from "express";
 import mongoose from "mongoose";
+import dotenv from "dotenv";
 
+dotenv.config(); // Load .env variables
 const app = express();
 const PORT = process.env.PORT || 5000;
 
